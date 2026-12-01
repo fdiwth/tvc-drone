@@ -54,5 +54,16 @@ dkms.conf
 # debug information files
 *.dwo
 
+# STM32CubeIDE build output (contains local paths)
+drone-firmware/Debug/
+drone-firmware/Release/
+
+# IDE launch configs (machine-specific)
+*.launch
+
+# KiCad cache/backups
+resources/pcb/fp-info-cache
+*-backups/
+
 # macOS
 .DS_Store
